@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "url": "https://zh.wikisource.org/wiki/三國演義",
+    "title": "罗贯中《三國演義》· 维基文库",
+    "scope": "毛纶、毛宗岗评改系统的一百二十回本。书中另收《序》《凡例》。依据各回页面去除维基标记、重排段落，回目从总目。",
+    "section": "原著",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 2,
+    "url": "https://commons.wikimedia.org/wiki/File:Romance_of_the_Three_Kingdoms_in_Illustrations_WDL11391.pdf",
+    "title": "《三国志图像》· 大魁堂刊本，WDL 11391",
+    "scope": "《三国志图像》大魁堂本。按扫描页拆分、校正方向及裁边，每回两图；题名参照本书回目，并非逐字释读图上题签。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 5,
+    "url": "https://commons.wikimedia.org/wiki/Category:Illustrations_of_the_Romance_of_the_Three_Kingdoms_(Qing_Dynasty_edition)",
+    "title": "维基共享资源 · 清刊本三国版画",
+    "scope": "清刊本图像分类，单人像据条目题名整理。局部作人物索引，原图页与逐件出处可在画廊打开。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 6,
+    "url": "https://www.gamecity.ne.jp/sangokushi40th/jp/history/",
+    "title": "光荣特库摩 · 三國志 历代系列年表",
+    "scope": "发行月份据日本官方系列史。原作与加强版分列，另摘录有标题的衍生作品。玩法小记与关联章节为本志另撰。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 9,
+    "url": "https://zh.wikisource.org/wiki/三國志_(維基文庫點校本)",
+    "title": "《三国志》维基文库点校本 · 陈寿撰、裴松之注",
+    "scope": "陈寿撰、裴松之注，维基文库点校本。魏书三十卷，蜀书十五卷，吴书二十卷；按卷取阅读文本，不含校勘附件等网页元素。",
+    "section": "史籍",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 10,
+    "url": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(Complete,_51,3x1191,5_cm)._1113._Palace_museum,_Beijing.jpg",
+    "title": "王希孟《千里江山图》卷 · 故宫博物院藏，维基共享资源",
+    "scope": "北宋王希孟《千里江山图》卷，故宫博物院藏。首页取局部，长卷缩放重编码。借景设色，不作汉末地理实录。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 12,
+    "url": "https://zh.wikipedia.org/wiki/三國演義角色列表",
+    "title": "《三国演义》角色列表 · 维基百科",
+    "scope": "维基百科贡献者整理的名录，取姓名、字、籍贯与部分短注，另有合并、简转和校订。只作人物查找，非史实判据。",
+    "section": "群英",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 13,
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-9900011197_增像全圖三國演義_六十卷,_一二0回_v.1.pdf",
+    "title": "《增像全图三国演义》卷一 · 台湾汉学数位典藏，维基共享资源",
+    "scope": "1930 年《增像全图三国演义》卷一。全幅三人绣像与局部肖像，裁图不作为人物真实容貌的证据。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 14,
+    "url": "https://zh.wikisource.org/wiki/三國演義/讀《三國志》法",
+    "title": "毛宗岗《读三国志法》· 维基文库",
+    "scope": "毛宗岗《读三国志法》，附于卷首。此处所说「三国志」指所评小说，不是陈寿纪传。",
+    "section": "原著",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 15,
+    "url": "https://github.com/google/fonts/tree/main/ofl/mashanzheng",
+    "title": "马善政毛笔楷书 · SIL OFL 1.1",
+    "scope": "马善政毛笔楷书，取标题用字，子集化并转为 WOFF2。",
+    "section": "字体",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 16,
+    "url": "https://github.com/google/fonts/tree/main/ofl/zcoolxiaowei",
+    "title": "站酷小薇体 · SIL OFL 1.1",
+    "scope": "站酷小薇体，取标题、姓名和界面用字，子集化并转为 WOFF2。",
+    "section": "字体",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 17,
+    "url": "https://naturalearth.s3.amazonaws.com/50m_raster/GRAY_50M_SR_W.zip",
+    "title": "Natural Earth · 1:50m Grayscale Shaded Relief",
+    "scope": "Natural Earth 1:50m 现代灰阶地貌。裁取东经 98°–125°、北纬 23°–43°，重新设色。",
+    "section": "舆图",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 18,
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip",
+    "title": "Natural Earth · Rivers + Lake Centerlines",
+    "scope": "Natural Earth 1:10m 当代主要河流与湖心线。河道不复原汉末走向。",
+    "section": "舆图",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 19,
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_coastline.zip",
+    "title": "Natural Earth · Coastline",
+    "scope": "Natural Earth 1:10m 现代海岸线，作山川背景。",
+    "section": "舆图",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 20,
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+    "title": "Natural Earth · Lakes",
+    "scope": "Natural Earth 1:10m 现代湖泊，作山川背景。",
+    "section": "舆图",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 21,
+    "url": "https://www.naturalearthdata.com/about/terms-of-use",
+    "title": "Natural Earth · Terms of Use",
+    "scope": "Natural Earth 栅格与矢量数据使用说明。",
+    "section": "舆图",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 8,
+    "url": "https://commons.wikimedia.org/wiki/Category:Illustrations_of_the_Romance_of_the_Three_Kingdoms_(Ming_Dynasty_edition)",
+    "title": "维基共享资源 · 明刊三国插图",
+    "scope": "明万历十九年周曰校刊《三国志通俗演义》版画，选第 070—076 图。与毛氏本按情节对照，题名为本志所拟。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 62,
+    "url": "https://commons.wikimedia.org/wiki/Category:Tsūzoku_Sangokushi_no_uchi_(A_Popular_Romance_of_the_Three_Kingdoms)_by_Utagawa_Kuniyoshi",
+    "title": "歌川国芳 · 通俗三国志三枚续（大英博物馆藏）",
+    "scope": "歌川国芳作，1853—1854 年。大英博物馆藏浮世绘，取 33 枚图版按画面拼为 11 组。逐件可看馆藏号与各单幅图源。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 63,
+    "url": "https://commons.wikimedia.org/wiki/File:FaZheng.jpg",
+    "title": "法正 · 清刊本绣像",
+    "scope": "法正，清刊本独幅人物像，局部另作索引。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 64,
+    "url": "https://commons.wikimedia.org/wiki/File:ZhangZhao.jpg",
+    "title": "张昭 · 清刊本绣像",
+    "scope": "张昭，清刊本独幅人物像，局部另作索引。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 65,
+    "url": "https://commons.wikimedia.org/wiki/File:ZhuRong.jpg",
+    "title": "祝融夫人 · 清刊本绣像",
+    "scope": "祝融夫人，清刊本独幅人物像，局部另作索引。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 66,
+    "url": "https://commons.wikimedia.org/wiki/File:ZhugeZhan.jpg",
+    "title": "诸葛瞻 · 清刊本绣像",
+    "scope": "诸葛瞻，清刊本独幅人物像，局部另作索引。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 67,
+    "url": "https://commons.wikimedia.org/wiki/File:荀攸_(cropped).jpg",
+    "title": "荀攸 · 维经堂《绣像第一才子书》",
+    "scope": "维经堂刊本卷首荀攸像。原件藏美国国会图书馆，采用共享资源上已裁切的图版。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 68,
+    "url": "https://commons.wikimedia.org/wiki/File:Jin_Wu_Di.jpg",
+    "title": "晋武帝司马炎 · 传阎立本《历代帝王图》局部",
+    "scope": "波士顿美术博物馆藏《历代帝王图》晋武帝局部，传阎立本绘。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 69,
+    "url": "https://commons.wikimedia.org/wiki/File:Fei_Yi_2016_Han_Zhao_Lie_Miao.jpg",
+    "title": "费祎 · Morio 摄于成都汉昭烈庙（2016）",
+    "scope": "Morio 摄《Fei Yi 2016 Han Zhao Lie Miao》，2016 年 6 月 9 日摄于成都。缩放、裁切、转 WebP，原照与改编图均按 CC BY-SA 4.0 共享。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 70,
+    "url": "https://archive.org/details/xiuxiangdiyicaiz188800",
+    "title": "文德堂《绣像第一才子书》卷首 · 伊利诺伊大学藏本",
+    "scope": "文德堂本，伊利诺伊大学厄巴纳-香槟分校藏。选取卷首题赞人物，按扫描页索引，略裁书口以外空白。",
+    "section": "丹青",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 22,
+    "url": "https://zh.wikipedia.org/wiki/三国演义系列",
+    "title": "智冠《三国演义》系列 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 23,
+    "url": "https://tv.cctv.com/2012/12/19/VIDA1355904363986430.shtml",
+    "title": "央视网 · 电视剧《三国演义》分集目录",
+    "scope": "八十四集标题与节目链接。栏目页另有录入年份，此处首播年代据央视九四版专题。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 24,
+    "url": "https://tv.cctv.com/special/ysbk/cctv94sanguoyanyi/index.shtml",
+    "title": "央视网 · 九四版《三国演义》回顾",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 25,
+    "url": "https://zh.wikipedia.org/wiki/三国_(电视剧)",
+    "title": "《三国》电视剧 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 26,
+    "url": "https://zh.wikipedia.org/wiki/赤壁_(電影)",
+    "title": "电影《赤壁》 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 27,
+    "url": "https://zh.wikipedia.org/wiki/三国演义_(动画)",
+    "title": "《三国演义》动画 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 28,
+    "url": "https://zh.wikipedia.org/wiki/三國志_(漫畫)",
+    "title": "横山光辉《三国志》 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 30,
+    "url": "https://zh.wikipedia.org/wiki/三国群英传系列",
+    "title": "《三国群英传》系列 · 维基百科",
+    "scope": "群英传代序与特点。原条目对初代、三代与八代的年月有出入，前两处仅列大致时期，八代采用发行页年份。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 31,
+    "url": "https://www.gamecity.ne.jp/smusou",
+    "title": "光荣特库摩 · 真・三國無双系列",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 35,
+    "url": "https://store.steampowered.com/app/779340/Total_War_THREE_KINGDOMS/?l=schinese",
+    "title": "SEGA / Creative Assembly · 全面战争：三国",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 36,
+    "url": "https://store.steampowered.com/app/875210/Heroes_of_the_Three_Kingdoms_8/?l=schinese",
+    "title": "宇峻奥汀 · 三国群英传 8",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 37,
+    "url": "https://zh.wikipedia.org/wiki/三国杀",
+    "title": "《三国杀》 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 38,
+    "url": "https://zh.wikipedia.org/wiki/失空斬",
+    "title": "京剧《失空斩》 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 41,
+    "url": "https://zh.wikisource.org/wiki/前赤壁賦",
+    "title": "苏轼《前赤壁赋》· 维基文库",
+    "scope": "外集选读，去除网页标记和异文浮注，增设简体转写与段落索引。",
+    "section": "文选",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 42,
+    "url": "https://zh.wikisource.org/wiki/蜀相",
+    "title": "杜甫《蜀相》· 维基文库",
+    "scope": "外集选读，去除网页标记和异文浮注，增设简体转写与段落索引。",
+    "section": "文选",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 43,
+    "url": "https://zh.wikisource.org/wiki/八陣圖",
+    "title": "杜甫《八阵图》· 维基文库",
+    "scope": "外集选读，去除网页标记和异文浮注，增设简体转写与段落索引。",
+    "section": "文选",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 46,
+    "url": "https://zh.wikipedia.org/wiki/三國志平話",
+    "title": "《三国志平话》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 47,
+    "url": "https://zh.wikipedia.org/wiki/吞食天地_(街机)",
+    "title": "卡普空《吞食天地》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 48,
+    "url": "https://zh.wikipedia.org/wiki/吞食天地II_赤壁之戰",
+    "title": "《吞食天地Ⅱ 赤壁之战》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 49,
+    "url": "https://zh.wikipedia.org/wiki/三国战纪",
+    "title": "《三国战纪》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 50,
+    "url": "https://zh.wikisource.org/wiki/念奴嬌_(蘇軾)",
+    "title": "苏轼《念奴娇》· 维基文库",
+    "scope": "外集选读，去除网页标记和异文浮注，增设简体转写与段落索引。",
+    "section": "文选",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 52,
+    "url": "https://zh.wikipedia.org/wiki/真·三國無雙系列",
+    "title": "《真·三国无双》系列 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 55,
+    "url": "https://zh.wikipedia.org/wiki/袁闊成",
+    "title": "袁阔成 · 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 56,
+    "url": "https://zh.wikipedia.org/wiki/三國志_(動畫電影)",
+    "title": "动画电影《三国志》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 57,
+    "url": "https://zh.wikipedia.org/wiki/派對咖孔明",
+    "title": "《派对咖孔明》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 58,
+    "url": "https://zh.wikipedia.org/wiki/三國志戰略版",
+    "title": "《三国志·战略版》· 维基百科",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 59,
+    "url": "https://zh.wikisource.org/wiki/後赤壁賦",
+    "title": "苏轼《后赤壁赋》· 维基文库",
+    "scope": "外集选读，去除网页标记和异文浮注，增设简体转写与段落索引。",
+    "section": "文选",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 60,
+    "url": "https://zh.wikisource.org/wiki/關大王獨赴單刀會",
+    "title": "关汉卿《关大王独赴单刀会》· 维基文库",
+    "scope": "外集选读，去除网页标记和异文浮注，增设简体转写与段落索引。",
+    "section": "文选",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 61,
+    "url": "https://www.thepaper.cn/newsDetail_forward_1299577",
+    "title": "澎湃新闻 · 57年版《三国演义》连环画为何珍贵？",
+    "scope": "作品条目与年代参照；选回与对照问题为本志所编。",
+    "section": "博物",
+    "accessed": "2026-12-30"
+  }
+]

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+/index.html text eol=lf -diff linguist-generated=true
+src/data/*.json linguist-generated=true
+# Preserve the original upstream license text, including its spacing.
+src/fonts/*-OFL.txt -whitespace
+*.webp binary
+*.jpg binary
+*.png binary
+*.woff2 binary

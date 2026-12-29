@@ -1,0 +1,412 @@
+[
+  {
+    "name": "三國志",
+    "date": "1985.12",
+    "anchor": "rtk_01",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅱ",
+    "date": "1989.12",
+    "anchor": "rtk_02",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅲ",
+    "date": "1992.02",
+    "anchor": "rtk_03",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅳ",
+    "date": "1994.02",
+    "anchor": "rtk_04",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅳ パワーアップキット",
+    "date": "1994.07",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志英傑伝",
+    "date": "1995.02",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅴ",
+    "date": "1995.12",
+    "anchor": "rtk_05",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志孔明伝",
+    "date": "1996.04",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅴ パワーアップキット",
+    "date": "1996.07",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅵ",
+    "date": "1998.03",
+    "anchor": "rtk_06",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅵ パワーアップキット",
+    "date": "1998.08",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志曹操伝",
+    "date": "1998.12",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Internet",
+    "date": "1999.04",
+    "anchor": "rtk_in",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅶ",
+    "date": "2000.02",
+    "anchor": "rtk_07",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅶ パワーアップキット",
+    "date": "2000.07",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅷ",
+    "date": "2001.06",
+    "anchor": "rtk_08",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅷ パワーアップキット",
+    "date": "2002.01",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志戦記",
+    "date": "2002.02",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志 Battlefield",
+    "date": "2002.08",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅸ",
+    "date": "2003.03",
+    "anchor": "rtk_09",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅸ パワーアップキット",
+    "date": "2003.08",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅹ",
+    "date": "2004.07",
+    "anchor": "rtk_10",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志Ⅹ パワーアップキット",
+    "date": "2005.01",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志11",
+    "date": "2006.03",
+    "anchor": "rtk_11",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志11 パワーアップキット",
+    "date": "2006.09",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志 Online",
+    "date": "2008.02",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志 TOUCH",
+    "date": "2009.10",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "100万人の三國志",
+    "date": "2010.10",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志12",
+    "date": "2012.04",
+    "anchor": "rtk_12",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志12 パワーアップキット",
+    "date": "2013.02",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志12 対戦版",
+    "date": "2013.09",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三国志ツクール",
+    "date": "2015.12",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志13",
+    "date": "2016.01",
+    "anchor": "rtk_13",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "妖怪三国志",
+    "date": "2016.04",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志13 パワーアップキット",
+    "date": "2017.02",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "妖怪三国志 国盗りウォーズ",
+    "date": "2018.01",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志14",
+    "date": "2020.01",
+    "anchor": "rtk_14",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志ヒーローズ",
+    "date": "2020.03",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志 覇道",
+    "date": "2020.09",
+    "anchor": "rtk_hd",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志14 パワーアップキット",
+    "date": "2020.12",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志8 REMAKE",
+    "date": "2024.10",
+    "anchor": "rtk_8r",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志 HEROES",
+    "date": "2025.01",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志8 REMAKE パワーアップキット",
+    "date": "2026.01",
+    "anchor": "rtk_8rp",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "三國志14 パワーアップキット Complete Edition",
+    "date": "2026.09",
+    "anchor": "",
+    "series": "三国志",
+    "source": 6
+  },
+  {
+    "name": "真·三国无双",
+    "date": "2000",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双2",
+    "date": "2001",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双3",
+    "date": "2003",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双4",
+    "date": "2005",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双5",
+    "date": "2007",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双6",
+    "date": "2011",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双7",
+    "date": "2013",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双8",
+    "date": "2018",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "真·三国无双 起源",
+    "date": "2025",
+    "series": "无双",
+    "source": 52
+  },
+  {
+    "name": "三国群英传1",
+    "date": "九十年代末",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传2",
+    "date": "1999",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传3",
+    "date": "世纪初",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传4",
+    "date": "2003",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传5",
+    "date": "2005",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传6",
+    "date": "2006",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传7",
+    "date": "2007",
+    "series": "群英传",
+    "source": 30
+  },
+  {
+    "name": "三国群英传8",
+    "date": "2021",
+    "series": "群英传",
+    "source": 36
+  }
+]
