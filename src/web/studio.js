@@ -50,7 +50,7 @@ function shelfRow(k, part) {
   const where = labelFor(s, n),
     text = collections[s][n - 1][pref.script][p];
   const note = lib.notes[k];
-  return `<article class="shelf-row"><div class="shelf-caption"><small>${shelfNames[s]} · 第 ${+p + 1} 段</small><h3>${link(h(where) + rowArrow(), resumeURL(k))}</h3></div><p class="shelf-line">${h(text.slice(0, 100))}${text.length > 100 ? '…' : ''}</p>
+  return `<article class="shelf-row"><div class="shelf-caption"><small>${shelfNames[s]} · 第 ${+p + 1} 段</small><h3>${link(h(where) + rowArrow(), resumeURL(k))}</h3></div><p class="shelf-line">${h(textPrefix(text, 100))}${text.length > 100 ? '…' : ''}</p>
  ${note ? `<p class="written">${h(note)}</p>` : ''}<div class="actions">${btn(icon('brush', 16) + (note ? '编辑批注' : '加批注'), 'para', dataAttr('key', k), 'plain')}${part === 'marks' ? btn('移除书签', 'unmark', dataAttr('key', k), 'plain') : ''}${link('回到这一段' + rowArrow(), resumeURL(k), 'textlink')}</div></article>`;
 }
 function libraryPage(part = 'recents') {
@@ -305,7 +305,7 @@ function sourcesPage(id = '') {
  <p>费祎塑像照片《Fei Yi 2016 Han Zhao Lie Miao》，Morio 摄于 2016 年 6 月 9 日，成都汉昭烈庙 ${sourceTag(69)}。缩放、裁切、转 WebP，原照与改编图依 ${ext('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/')} 共享。${sourceLink(69, '原照与署名')}</p>
  <p>本志原创程序按 MIT 许可发布。第三方文字、图像与字库保留各自许可。${ext('GitHub · Sanguo_Atlas', 'https://github.com/ctcrst/Sanguo_Atlas')}</p>
  <details><summary>原创程序 · MIT License</summary><pre>${h(D.mit)}</pre></details>
- <p>字库为马善政毛笔楷书与站酷小薇体的 WOFF2 子集，正文使用设备上可用的中文字体。</p>${D.licenses.map((text, i) => `<details><summary>${i ? '站酷小薇体' : '马善政毛笔楷书'} · SIL Open Font License 1.1</summary><pre>${h(text)}</pre></details>`).join('')}</section>
+ <p>标题字库为马善政毛笔楷书与站酷小薇体的 WOFF2 子集，正文使用设备上的中文字体。另有「山河补字」，从花园明朝 ${sourceTag(71)} 选取两部书用到的 52 个字形，供离线阅读 ${sourceTag(72)}。</p>${D.licenses.map((text, i) => `<details><summary>${['马善政毛笔楷书', '站酷小薇体', '山河补字（Shanhe Ext）'][i]} · SIL Open Font License 1.1</summary><pre>${h(text)}</pre></details>`).join('')}</section>
  ${kinds
    .map(
      (k) =>

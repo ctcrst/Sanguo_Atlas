@@ -93,12 +93,17 @@ def check(browser, engine, mobile=False):
         click('[data-do="script"]')
         click(f"#p-{ref['p']} .para-index")
         click('[data-do="bookmark"]')
-        L("#noteText").fill("赤壁 <img src=x onerror=alert(1)> & 札记")
+        prefix = "赤壁 <img src=x onerror=alert(1)> & ".ljust(89, "注")
+        note = prefix + "𩅦 · 札记"
+        L("#noteText").fill(note)
         click('[data-do="saveNote"]')
-        assert key()["marks"][k] and key()["notes"][k].endswith("札记")
+        assert key()["marks"][k] and key()["notes"][k] == note
+        marker = L(f"#p-{ref['p']} .para-index")
+        expect(marker).to_have_attribute("title", prefix)
         p.reload(wait_until="domcontentloaded")
         expect(L("#target")).to_be_in_viewport()
-        assert k in key()["notes"]
+        assert key()["notes"][k] == note
+        expect(marker).to_have_attribute("title", prefix)
         assert not L("img[src=x]").count()
         click('[data-do="settings"]')
         click('[data-opt="vertical"]')
@@ -114,7 +119,37 @@ def check(browser, engine, mobile=False):
         expect(L(".chapter-link")).to_have_count(1)
         click(".chapter-link")
         expect(L("h1")).to_contain_text("三分")
+        expect(L("#p-0")).to_contain_text("孙𩅦")
+        length = sum(map(len, BOOK[-1]["p"]))
+        expect(L(".read-meta")).to_contain_text(f"{length:,} 字符")
+        assert L("#p-0").evaluate(
+            """async node => {
+                const spec = '24px ' + getComputedStyle(node).fontFamily;
+                const faces = await document.fonts.load(spec, '𩅦');
+                return faces.some(f => f.family === 'ShanheExt' && f.status === 'loaded');
+            }"""
+        ), "Missing embedded font for 孙𩅦"
+        shot("rare-han")
         layout()
+        # Snippets can cut a supplementary character on either side of a match.
+        for page, query, snippet, target in [
+            ("75/23", "大将，相继而", "…𦩷𦪇船中", "大将，相继而"),
+            ("76/14", "曰：「悔不听足下", "伏于𦩷…", "曰：「悔不听足下"),
+            ("97/17", "征𩣵馬開兩石", "征𩧻马，开两石", "征𩧻马，开两石"),
+        ]:
+            click('[data-do="search"]')
+            L("#omni").fill(query)
+            match = f'#results a[href^="#read/b/{page}/"]'
+            expect(L(match + " .found-line")).to_contain_text(snippet)
+            click(match)
+            expect(L("#target")).to_have_text(target)
+            expect(L("#target")).to_be_in_viewport()
+        # The 180 UTF-16 unit link limit falls between the two halves of 𩅦.
+        passage = load("records")[47]["s"][19]
+        split = passage.index("𩅦")
+        quote = passage[split - 179 : split + 5]
+        go("read/r/48/19/" + quote)
+        expect(L("#target")).to_have_text(quote[:179])
         go("people")
         L("#personQuery").fill("孔明")
         click(".person-tile")

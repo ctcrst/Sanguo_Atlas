@@ -88,6 +88,22 @@
     "accessed": "2026-12-30"
   },
   {
+    "id": 71,
+    "url": "https://glyphwiki.org/hanazono/",
+    "title": "GlyphWiki Project · 花园明朝（2017-09-04）",
+    "scope": "花园明朝 2017 年版的发布页与校验值。两部书共用的补字字体取自这一版。",
+    "section": "字体",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": 72,
+    "url": "https://glyphwiki.org/hanazono/hanazono-20170904.zip",
+    "title": "GlyphWiki Project · Hanazono 2017-09-04 字体与许可原包",
+    "scope": "取 HanaMinA、HanaMinB 的 52 个扩展汉字，合并并改名为 Shanhe Ext，转为 WOFF2。按原包提供的 SIL OFL 1.1 分发。",
+    "section": "字体",
+    "accessed": "2026-12-30"
+  },
+  {
     "id": 17,
     "url": "https://naturalearth.s3.amazonaws.com/50m_raster/GRAY_50M_SR_W.zip",
     "title": "Natural Earth · 1:50m Grayscale Shaded Relief",

@@ -10,6 +10,13 @@
   font-display: swap;
   font-weight: 400;
 }
+@font-face {
+  font-family: ShanheExt;
+  src: url('@@EXT@@') format('woff2');
+  font-display: swap;
+  font-weight: 400;
+  unicode-range: U+3400-4DBF, U+20000-2B73F;
+}
 #inking {
   position: fixed;
   inset: 0 auto auto 0;
@@ -56,12 +63,13 @@ img[data-art]:not([src]) {
   --measure: 1220px;
   --radius: 5px;
   --song:
-    'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Source Han Serif CN', 'SimSun',
-    'AR PL UMing CN', 'PMingLiU', serif;
+    ShanheExt, 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Source Han Serif CN',
+    'SimSun', 'AR PL UMing CN', 'PMingLiU', serif;
   --kai: 'Kaiti SC', 'STKaiti', 'KaiTi', 'DFKai-SB', 'FangSong', var(--song);
   --display: Display, var(--song);
   --brush: Brush, var(--kai);
-  --sans: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+  --sans:
+    ShanheExt, system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
   --reading-size: 21px;
   --leading: 2.05;
   --reading-width: 740px;

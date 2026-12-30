@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / 'src'
 OUT = ROOT / 'index.html'
 SHELVES = ('book', 'records', 'preface', 'works')
-FONTS = ('mashanzheng', 'zcoolxiaowei')
+FONTS = ('mashanzheng', 'zcoolxiaowei', 'shanheext')
 TABLES = SHELVES + ('summaries', 'events', 'people', 'ties', 'guide', 'art', 'atlas', 'games',
                     'timeline', 'episodes', 'collection', 'quiz', 'sources', 'bios', 'mapchars')
 JS = 'base reader search people study atlas museum studio main'.split()
@@ -83,7 +83,7 @@ def assemble(out, data, web, art, fonts):
     styles = '\n'.join(text(web / (name + '.css')) for name in CSS)
     if '</script' in code.lower() or '</style' in styles.lower():
         raise ValueError('Unexpected inline tag boundary')
-    for tag, name in zip(('@@BRUSH@@', '@@HEADING@@'), FONTS):
+    for tag, name in zip(('@@BRUSH@@', '@@HEADING@@', '@@EXT@@'), FONTS):
         styles = styles.replace(tag, 'data:font/woff2;base64,' + b64(fonts / (name + '.woff2')))
     code = "(()=>{\n'use strict';\n" + code + '\n})();'
     shell = text(web / 'index.html').replace('@@STYLE@@', styles).replace('@@CODE@@', code)

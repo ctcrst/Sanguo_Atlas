@@ -7,8 +7,10 @@ const { book: B, records: R, people: P, events: E, art: A, guide: G, atlas: M, b
 // Recover the editor's aligned simplified paragraphs, including context-specific exceptions.
 for (const shelf of [B, R, D.works, D.preface])
   for (const c of shelf) {
+    c.charCount = 0;
     c.s = c.p.map((line, j) => {
       const letters = Array.from(line, (ch) => D.mapchars[ch] || ch);
+      c.charCount += letters.length;
       for (const [i, ch] of c.corrections?.[j] || []) letters[i] = ch;
       return letters.join('');
     });
@@ -68,6 +70,9 @@ const short = (x) =>
   String(x || '')
     .replaceAll('　', ' ')
     .trim();
+// Preserve the UTF-16 size limit without leaving half a supplementary character.
+const textPrefix = (text, limit) =>
+  text.slice(0, text.codePointAt(limit - 1) > 0xffff ? limit - 1 : limit);
 const titleOf = (n, trad = false) => (trad ? B[n - 1].title : B[n - 1].t).split('　');
 const chapterName = (n) => titleOf(n)[0],
   evRef = (i) => [E[i].n, E[i].p, E[i].key];
@@ -101,10 +106,10 @@ const fold = (x) =>
   String(x ?? '')
     .normalize('NFC')
     .toLowerCase()
-    .replace(/[\u3400-\uffff]/g, (c) => chars[chars[c] || c] || chars[c] || c);
+    .replace(/[\u3400-\u{10ffff}]/gu, (c) => chars[chars[c] || c] || chars[c] || c);
 const compact = (x) => fold(x).replace(/[\s，。！？：「」『』、（）《》“”‘’·•—；,.!?:;"'()\-]/g, '');
 const has = (s, q) => compact(s).includes(compact(q));
-const bookWordCount = B.reduce((a, c) => a + c.p.join('').length, 0);
+const bookWordCount = B.reduce((a, c) => a + c.charCount, 0);
 const sourceById = new Map(D.sources.map((x) => [x.id, x]));
 const sourceLink = (id, text = '') => {
   let x = sourceById.get(id);
@@ -271,7 +276,7 @@ function sanitize(raw) {
   for (const [key, val] of Object.entries(raw.notes || {}))
     if (validKey(key) && typeof val === 'string' && val.trim()) x.notes[key] = val;
   for (const [key, val] of Object.entries(raw.stars || {}))
-    if (isLocal(key) && typeof val === 'string') x.stars[key] = val.slice(0, 180);
+    if (isLocal(key) && typeof val === 'string') x.stars[key] = textPrefix(val, 180);
   if (Array.isArray(raw.recent)) x.recent = raw.recent.filter(validKey).slice(0, 32);
   if (Array.isArray(raw.wrong))
     x.wrong = uniq(raw.wrong.filter((i) => Number.isInteger(i) && D.quiz[i]));

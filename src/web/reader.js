@@ -106,7 +106,7 @@ function otherBooks(s) {
           id = rec ? 9 : c.source || (num === 2 ? 14 : 1);
         if (q && +q !== num && !has([c.title, c.t, c.author, ...sub.map((x) => x[0])].join(' '), q))
           return;
-        html += `<article class="volume"><div>${link(`<span>${pad(num)}</span><h2>${h(short(c.t || c.title))}</h2>`, readingURL(s, num), 'volume-link')}${sourceTag(id)}${lib.positions[`${s}:${num}`] != null ? readLink([num, lib.positions[`${s}:${num}`]], s, '续读') : ''}</div>${c.author ? `<p>${h(c.author)}</p>` : ''}${sub.length ? `<div class="who-list">${sub.map(([x, p]) => link(h(x), refURL([num, p], s), 'name-link')).join('')}</div>` : ''}<p class="fine">${fmt(c.p.join('').length)} 字符 · ${c.p.length} 段</p></article>`;
+        html += `<article class="volume"><div>${link(`<span>${pad(num)}</span><h2>${h(short(c.t || c.title))}</h2>`, readingURL(s, num), 'volume-link')}${sourceTag(id)}${lib.positions[`${s}:${num}`] != null ? readLink([num, lib.positions[`${s}:${num}`]], s, '续读') : ''}</div>${c.author ? `<p>${h(c.author)}</p>` : ''}${sub.length ? `<div class="who-list">${sub.map(([x, p]) => link(h(x), refURL([num, p], s), 'name-link')).join('')}</div>` : ''}<p class="fine">${fmt(c.charCount)} 字符 · ${c.p.length} 段</p></article>`;
       });
       put($('#otherList'), html || empty('未检出书目', '可按篇名、作者、卷数或传主查找。'));
     }
@@ -153,20 +153,24 @@ function findOffset(text, query) {
   if (!look) return null;
   const map = [];
   let flat = '';
-  for (let j = 0; j < text.length; j++) {
-    const c = compact(text[j]);
-    if (c) {
-      flat += c;
-      map.push(j);
-    }
+  // Normalization can change UTF-16 length. Map each folded unit to the complete source character.
+  let offset = 0;
+  for (const ch of text) {
+    const folded = compact(ch);
+    flat += folded;
+    for (let k = 0; k < folded.length; k++) map.push([offset, offset + ch.length]);
+    offset += ch.length;
   }
   const p = flat.indexOf(look);
-  return p < 0 ? null : [map[p], map[p + look.length - 1] + 1];
+  return p < 0 ? null : [map[p][0], map[p + look.length - 1][1]];
 }
 function fragmentText(text, q = '', length = 104) {
-  const find = findOffset(text, q),
-    lo = Math.max(0, (find?.[0] || 0) - Math.floor(length * 0.33)),
+  const find = findOffset(text, q);
+  let lo = Math.max(0, (find?.[0] || 0) - Math.floor(length * 0.33)),
     end = Math.min(text.length, Math.max(lo + length, find?.[1] || 0));
+  // Match offsets are UTF-16 indices. Expand a cut through a supplementary character.
+  if (text.codePointAt(lo - 1) > 0xffff) lo--;
+  if (text.codePointAt(end - 1) > 0xffff) end++;
   return (
     (lo ? '…' : '') +
     (find
@@ -220,11 +224,12 @@ function paraIcon(key, i) {
     (lib.marks[key] ? icon('mark', 14) : '') + (lib.notes[key] ? icon('brush', 14) : '') + pad(i + 1)
   );
 }
+const noteHint = (note) => (note ? textPrefix(note, 90) : '书签 · 批注 · 摘录');
 function readerParagraph(s, n, c, i, p, q) {
   const key = locationKey(s, n, i),
     note = lib.notes[key],
     title = c.toc?.find(([, p0]) => p0 === i)?.[0];
-  return `${title ? `<h3 class="inner-title">${h(title)}</h3>` : ''}<p id="p-${i}" data-p="${i}" class="para${p === i ? ' pointed' : ''}${c.v?.includes(i) ? ' verse' : ''}${i === 0 ? ' first' : ''}">${btn(paraIcon(key, i), 'para', `aria-label="第 ${i + 1} 段，书签和批注" title="${h(note?.slice(0, 90) || '书签 · 批注 · 摘录')}" ${dataAttr('key', key)}`, 'para-index' + (note || lib.marks[key] ? ' inked' : ''))}<span class="para-text">${displayParagraph(s, c, i, p === i ? q : '')}</span></p>`;
+  return `${title ? `<h3 class="inner-title">${h(title)}</h3>` : ''}<p id="p-${i}" data-p="${i}" class="para${p === i ? ' pointed' : ''}${c.v?.includes(i) ? ' verse' : ''}${i === 0 ? ' first' : ''}">${btn(paraIcon(key, i), 'para', `aria-label="第 ${i + 1} 段，书签和批注" title="${h(noteHint(note))}" ${dataAttr('key', key)}`, 'para-index' + (note || lib.marks[key] ? ' inked' : ''))}<span class="para-text">${displayParagraph(s, c, i, p === i ? q : '')}</span></p>`;
 }
 function pageStep(s, n, delta) {
   let next = +n + delta,
@@ -263,7 +268,7 @@ function readerPage(key = 'b', num = 1, pos = '', query = '') {
     n = clamp(num, 1, collections[s].length),
     c = collections[s][n - 1],
     p = pos === '' ? -1 : clamp(pos, 0, c.p.length - 1),
-    q = query.slice(0, 180);
+    q = textPrefix(query, 180);
   if (s === 'b' && !visible(n))
     return `<div class="wrap narrow">${crumb([['原著', H('book')]])}${sectionHead(chapterName(n))}${limited(`当前只展开至第 ${pref.limit} 回。`)}${btn('展开到本回并阅读', 'advance', `data-n="${n}"`, 'btn primary')}</div>`;
   const trad = pref.script === 'p',
@@ -275,7 +280,7 @@ function readerPage(key = 'b', num = 1, pos = '', query = '') {
           : [shelfNames[s], c[trad ? 'title' : 't']];
   const last = pageStep(s, n, -1),
     next = pageStep(s, n, 1),
-    len = c.p.join('').length;
+    len = c.charCount;
   ready(() => startReader(s, n, p, q));
   return `<div class="reader-shell">${readerTools(s, n, c)}<article class="reading" lang="${trad ? 'zh-Hant' : 'zh-Hans'}">
  <header class="read-title"><div class="read-kicker"><i></i>${h(parts[0])}<i></i></div><h1>${parts
@@ -505,7 +510,7 @@ function syncMark(key) {
   if (el) {
     el.innerHTML = paraIcon(key, +p);
     el.classList.toggle('inked', !!lib.marks[key] || !!lib.notes[key]);
-    el.title = lib.notes[key]?.slice(0, 90) || '书签 · 批注 · 摘录';
+    el.title = noteHint(lib.notes[key]);
   }
 }
 function showSettings() {

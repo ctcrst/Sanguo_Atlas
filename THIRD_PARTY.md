@@ -32,10 +32,11 @@
 
 ## 字体
 
-标题嵌入以下字库的 WOFF2 子集，正文使用设备字体。两款字库均按 SIL Open Font License 1.1 分发，完整版权及许可随文件提供：
+标题使用前两款字体，正文使用设备上的中文字体，另以「山河补字」显示书中容易缺字的扩展汉字。三个 WOFF2 子集均按 SIL Open Font License 1.1 分发，完整版权及许可随文件提供：
 
 - [Ma Shan Zheng · 马善政毛笔楷书](https://github.com/google/fonts/tree/main/ofl/mashanzheng) · [OFL](src/fonts/mashanzheng-OFL.txt)
 - [ZCOOL XiaoWei · 站酷小薇体](https://github.com/google/fonts/tree/main/ofl/zcoolxiaowei) · [OFL](src/fonts/zcoolxiaowei-OFL.txt)
+- **Shanhe Ext · 山河补字** · [OFL](src/fonts/shanheext-OFL.txt)。字形来自 GlyphWiki Project 的[花园明朝](https://glyphwiki.org/hanazono/)（[2017-09-04 原包](https://glyphwiki.org/hanazono/hanazono-20170904.zip)），取 HanaMinA、HanaMinB 中两部书用到的 52 个扩展汉字，保留字形与横竖排度量，合并、改名并转为 WOFF2。采用原包双许可中的 SIL OFL 1.1。
 
 ## 游戏、电视与其他作品
 
